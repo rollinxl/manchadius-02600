@@ -4,7 +4,7 @@ Matamarcianos manchego de avance lateral: tres naves, tres fases con jefe y much
 
 ## Descarga
 
-En [Releases](../../releases/latest) está el instalador para Windows (64 bits). Si ya tienes una versión anterior, instala la nueva encima.
+En [Releases](../../releases/latest) están el instalador para Windows (64 bits) y la APK para Android 7 o posterior (64 bits). Si ya tienes una versión anterior, instala la nueva encima.
 
 Windows puede avisar de «editor desconocido» porque el instalador no lleva firma digital: *Más información → Ejecutar de todas formas*.
 
@@ -18,3 +18,10 @@ Windows puede avisar de «editor desconocido» porque el instalador no lleva fir
 | Bomba | X o Ctrl |
 | Pausa | P o Esc |
 | Pantalla completa | F11 |
+
+## Android
+
+Copia `Manchadius-02600.apk` al móvil, ábrela y permite la instalación de esa procedencia.
+
+- Pulgar izquierdo en la mitad izquierda: mover. La nave dispara sola.
+- Botones de la derecha: MEJORA y BOMBA. Arriba a la derecha: pausa.
