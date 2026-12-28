@@ -1,6 +1,6 @@
 # Manchadius 02600
 
-Matamarcianos manchego de avance lateral: tres naves, tres fases con jefe y mucha uva.
+Matamarcianos manchego de avance lateral: cuatro naves, cuatro fases con jefe y mucha uva.
 
 ## Descarga
 
